@@ -1,0 +1,7 @@
+{
+  "name": "RescueConnect",
+  "description": "A centralized emergency coordination platform for rescue agencies to share real-time locations and coordinate responses using AI.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
